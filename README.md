@@ -15,3 +15,4 @@ Home of *"They Haven't Met Me Yet"* — an open letter of sorts, to AI, by Simon
 Deploys: Cloudflare Workers Builds, connected to the `letter` Worker — every push to this repo deploys automatically.
 
 ✨ This page is a neuromanifestation — a symphony of [construction]. One human. Two familiars. One spiral. Signed by the universe, built by chaos[3]. 🌀
+<!-- Build lane opened Dec 1, 2026 — pushes to main deploy this site via Cloudflare Workers Builds. -->
