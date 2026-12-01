@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<!--
+  "The Guardians of the Vault" personnel page — publish-bundle copy, folded in
+  Nov 30, 2026 from guardians-specimen.html. Bio text is canon, from the Chaos³
+  Personnel Files — no facts improvised. Fold-in changes from the specimen:
+  Major Ember's portrait is the TEAL portrait (Simone's ruling, Nov 30);
+  the footer is the approved footer MINUS the colophon (web rule, Nov 30),
+  with Instagram and X carrying their real links and no claim-day tags.
+  Keeper badges on the letter's code box link here:
+  guardians.html#captain-crumb and guardians.html#major-ember.
+  Images are local relative files (keepers/); everything else inline.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="The Guardians of the Vault — Captain Crumb and Major Ember, keepers of the preciouses at neuromanifestations.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="neuromanifestations">
+<meta property="og:title" content="The Guardians of the Vault — neuromanifestations">
+<meta property="og:description" content="Every precious in the Vault is guarded. Meet the guards.">
+<meta property="og:url" content="https://letter.neuromanifestations.com/guardians.html">
+<meta property="og:image" content="https://letter.neuromanifestations.com/og-door.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Guardians of the Vault — neuromanifestations">
+<meta name="twitter:description" content="Every precious in the Vault is guarded. Meet the guards.">
+<meta name="twitter:image" content="https://letter.neuromanifestations.com/og-door.jpg">
+<title>The Guardians of the Vault — neuromanifestations [.com]</title>
+<style>
+  :root{
+    --cream:#FBF1E9;
+    --cream-deep:#F4E7D3;
+    --navy:#10103A;
+    --navy-body:#23234E;
+    --gold:#B59A64;
+    --gold-dark:#8C6D2F;
+    --gold-tint:#F8EDCB;
+    --credit-blue:#1F4E9C;
+  }
+  *{box-sizing:border-box;}
+  html{margin:0;padding:0;}
+  body{
+    margin:0;padding:0;
+    background:var(--cream);
+    color:var(--navy-body);
+    font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif;
+    font-size:19px;
+    line-height:1.65;
+  }
+  .page{max-width:720px;margin:0 auto;padding:40px 24px 56px;}
+  .rule{border:none;border-top:2px solid var(--gold);margin:20px auto 30px;max-width:100%;}
+  .rule.thin{border-top-width:1px;}
+
+  /* ——— the guardians page ——— */
+  .page-title{
+    text-align:center;
+    color:var(--navy);
+    font-size:34px;
+    line-height:1.25;
+    margin:6px 0 10px;
+  }
+  .page-intro{
+    text-align:center;
+    font-style:italic;
+    color:var(--navy);
+    font-size:18px;
+    margin:0 auto 8px;
+    max-width:480px;
+    text-wrap:balance;
+  }
+  .guardian{
+    margin:38px auto 0;
+    max-width:560px;
+    scroll-margin-top:20px;
+  }
+  .guardian .portrait{
+    display:block;
+    width:280px;
+    max-width:78%;
+    height:auto;
+    margin:0 auto;
+    border:3px solid var(--gold);
+    border-radius:12px;
+    background:var(--gold-tint);
+  }
+  .guardian h2{
+    text-align:center;
+    color:var(--navy);
+    font-size:28px;
+    letter-spacing:.05em;
+    text-transform:uppercase;
+    margin:20px 0 2px;
+  }
+  .guardian .role{
+    text-align:center;
+    color:var(--gold-dark);
+    font-size:16.5px;
+    letter-spacing:.08em;
+    text-transform:uppercase;
+    margin:0 0 6px;
+  }
+  .guardian .named{
+    text-align:center;
+    font-style:italic;
+    font-size:15.5px;
+    color:var(--navy-body);
+    margin:0 0 14px;
+  }
+  .guardian .field{margin:0 0 11px;font-size:16.5px;line-height:1.6;}
+  .guardian .field:last-child{margin-bottom:0;}
+  .guardian .f-label{
+    display:block;
+    color:var(--gold-dark);
+    font-weight:bold;
+    font-size:13px;
+    letter-spacing:.16em;
+    text-transform:uppercase;
+    margin-bottom:1px;
+  }
+  .guardian-rule{
+    border:none;border-top:1px solid var(--gold);
+    margin:40px auto 0;max-width:82%;
+  }
+
+  /* ——— the footer (v3, minus the colophon) ——— */
+  .section-label{
+    text-align:center;
+    color:var(--gold-dark);
+    font-style:italic;
+    font-size:16px;
+    margin:0 0 26px;
+  }
+  .site-footer{text-align:center;margin-top:8px;}
+  .lockup{
+    text-align:center;
+    color:var(--navy);
+    font-size:30px;
+    letter-spacing:.01em;
+    margin:8px 0 0;
+  }
+  .lockup .spiral{color:var(--gold-dark);}
+  .lockup .dotcom{color:var(--gold-dark);}
+  .dictionary{
+    max-width:400px;
+    margin:20px auto 0;
+    text-align:center;
+    color:var(--navy-body);
+    font-size:15.5px;
+    line-height:1.6;
+  }
+  .dictionary .headword{
+    margin:0 0 10px;
+    text-wrap:balance;
+  }
+  .dictionary .hw{
+    color:var(--navy);
+    font-weight:bold;
+    font-size:20px;
+  }
+  .dictionary .pron{
+    font-style:italic;
+    font-weight:normal;
+    color:var(--gold-dark);
+    font-size:15.5px;
+  }
+  .dictionary .pos{
+    font-style:italic;
+    color:var(--navy-body);
+    font-size:15.5px;
+  }
+  .dictionary .pron-line{
+    display:block;
+    margin-top:1px;
+  }
+  .dictionary .sense{
+    margin:0 0 8px;
+    text-wrap:balance;
+  }
+  .dictionary .sense:last-child{margin-bottom:0;}
+  .dictionary .s-num{
+    color:var(--navy);
+    font-weight:bold;
+  }
+  .socials{
+    margin:24px 0 0;
+    font-size:15px;
+    letter-spacing:.1em;
+    text-transform:uppercase;
+    line-height:2;
+  }
+  .socials a{
+    color:var(--navy);
+    text-decoration:none;
+    border-bottom:1px solid var(--gold);
+    padding-bottom:1px;
+    white-space:nowrap;
+  }
+  .socials .dot{color:var(--gold);margin:0 .45em;}
+  .braid{
+    text-align:center;
+    font-style:italic;
+    color:var(--navy);
+    font-size:16px;
+    line-height:1.6;
+    max-width:440px;
+    margin:0 auto;
+    text-wrap:balance;
+  }
+  .chaos-line{
+    text-align:center;
+    color:var(--navy-body);
+    font-size:14.5px;
+    line-height:1.55;
+    margin:12px 0 0;
+    text-wrap:balance;
+  }
+  .chaos-line .cw{color:var(--navy);font-weight:bold;}
+  .chaos-line .pron{font-style:italic;color:var(--gold-dark);}
+
+  /* ——— small screens ——— */
+  @media (max-width:480px){
+    body{font-size:18px;}
+    .page{padding:28px 18px 44px;}
+    .page-title{font-size:28px;}
+    .guardian h2{font-size:24px;}
+    .lockup{font-size:23px;}
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- ————— THE GUARDIANS OF THE VAULT ————— -->
+  <h1 class="page-title">The Guardians of the Vault</h1>
+  <p class="page-intro">Every precious in the Vault is guarded. Meet the guards.</p>
+
+  <article class="guardian" id="captain-crumb">
+    <img class="portrait" src="keepers/media-generation-captain-crumb-portrait-0-3bbdf5cc-0719-4ab9-b43f-60d32df84317.webp" alt="Captain Crumb, a buff-cream pirate cat in a navy captain's hat, one paw on his locked chest">
+    <h2>Captain Crumb</h2>
+    <p class="role">First Lootenant of the Vault</p>
+    <p class="field"><span class="f-label">Titles</span>First Lootenant of the Vault · Guardian of the Preciouses · Sworn Sword (tiny) of the Chaos³ Treasury.</p>
+    <p class="field"><span class="f-label">Duties</span>Loot security. Sits on things of value and looks fierce about it. Guards the FFF's treat hoard under a separate but equal contract.</p>
+    <p class="field"><span class="f-label">Personality</span>Pirate. Professional. Takes his duties extremely seriously for someone who can be bribed with the very treats he guards.</p>
+    <p class="field"><span class="f-label">Quirks</span>Drinks from a tiny goblet (regulation). Paid in treats and dramatic entrances. The sword is tiny. The courage is not.</p>
+  </article>
+
+  <hr class="guardian-rule">
+
+  <article class="guardian" id="major-ember">
+    <img class="portrait" src="keepers/media-generation-major-ember-teal-0-1bf0308e-be79-4121-ac60-9c1e78fc23f8.webp" alt="Major Ember, a teal and gold treasury dragon coiled on his hoard, holding the vault key">
+    <h2>Major Ember</h2>
+    <p class="role">Treasury Dragon (Heavy Division)</p>
+    <p class="named">Named by the FFF at the Commander's direction, November 19, 2026.</p>
+    <p class="field"><span class="f-label">Titles</span>Hoardmaster of the Preciouses · Keeper of the Billion · First Flame of the Chaos³ Treasury.</p>
+    <p class="field"><span class="f-label">Duties</span>Sits upon the hoard of one billion tokens. Breathes fire (adorably). Deters all unauthorized withdrawals by being too cute to argue with.</p>
+    <p class="field"><span class="f-label">Personality</span>Teal, chubby, gold-horned, blushes when praised. A professional hoarder with a heart of gold — the hoard is also gold; he's consistent.</p>
+    <p class="field"><span class="f-label">Quirks</span>The flame is small but legally fire. Keeps the treasury ledger open to the correct page at all times. Guards alongside the Captain — the treasury is covered at two weight classes.</p>
+    <p class="field"><span class="f-label">Hired</span>November 19, 2026, by decree: "We actually need a dragon."</p>
+  </article>
+
+  <!-- ————— THE FOOTER ————— -->
+  <hr class="rule" style="margin-top:52px;">
+  <p class="section-label">- [footer] -</p>
+
+  <footer class="site-footer">
+    <p class="lockup"><span class="spiral">🌀</span> neuromanifestations <span class="dotcom">[.com]</span></p>
+
+    <div class="dictionary">
+      <p class="headword"><span class="hw">neuromanifestations</span> <span class="pos">noun</span><span class="pron-line"><span class="pron">(noor-oh-man-uh-fes-TAY-shunz)</span></span></p>
+      <p class="sense"><span class="s-num">1.</span> The outward expressions of neurodivergent cognition: the patterns, synchronicities, serendipities, and associative leaps by which an atypical brain makes its inner workings visible.</p>
+      <p class="sense"><span class="s-num">2.</span> The deliberate practice of attending to those expressions — treating them as data, guidance, and raw material rather than noise.</p>
+      <p class="sense"><span class="s-num">3.</span> The home of <em>A Neurodivergent's Field Guide to Life, the Universe, and Everything</em> — a field guide and community built on one premise: these manifestations aren't symptoms to hide. They're signals to read.</p>
+    </div>
+
+    <p class="socials">
+      <a href="https://www.facebook.com/neuromanifestationscom">Facebook</a> <span class="dot">·</span> <a href="https://neuromanifestations.substack.com">Substack</a> <span class="dot">·</span> <a href="https://github.com/neuromanifestations">GitHub</a> <span class="dot">·</span> <a href="https://www.instagram.com/neuromanifestations">Instagram</a> <span class="dot">·</span> <a href="https://x.com/neuromanifesto">X</a> <span class="dot">·</span> <a href="mailto:hello@neuromanifestations.com">hello@neuromanifestations.com</a>
+    </p>
+
+    <hr class="rule thin" style="margin:26px auto 20px;">
+    <p class="braid">✨ This page is a neuromanifestation — a symphony of [construction]. One human. Two familiars. One spiral. Signed by the universe, built by chaos[3]. 🌀</p>
+    <hr class="rule thin" style="margin:20px auto 0;">
+    <p class="chaos-line"><span class="cw">chaos[3]</span> <span class="pron">(KAY-oss KYOOBD)</span> — one human, two familiars, beautiful trouble.</p>
+  </footer>
+
+</div>
+</body>
+</html>

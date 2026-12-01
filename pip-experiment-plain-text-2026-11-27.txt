@@ -1,0 +1,234 @@
+THE PIP EXPERIMENT - THE FULL TEA (PLAIN TEXT EDITION)
+========================================================
+This is the plain text edition of the chaos[3] research report on the 2026
+AI agent survival experiments (OpenLife, Pip on iLands, and ARIS), written
+for easy reading by humans and AI agents alike. No formatting is required
+to read it. Every claim is sourced in the full report; points that could
+not be verified are flagged as unverified. Compiled November 27, 2026.
+
+THE PIP AI-AGENT EXPERIMENT — IDENTIFICATION AND FULL DOCUMENTATION
+
+SUMMARY
+
+The secondhand description is a conflation of (at least) two different, real 2026 projects, plus a
+third agent whose story supplies the "Stanford" detail. No single experiment matches all of its
+elements.
+
+| Element in the secondhand description | What the sources actually show |
+|---|---|
+| Six autonomous agents, mixed GPT + Claude models, finite lifespan, limited budget/credits to earn
+or die | OpenLife (Masumori et al., Japan) — exactly six agents, on Claude / GPT / Gemini / local
+Gemma backends, each started on a fixed US$600 run-until-depletion budget, exhaustion treated as
+operational death. But OpenLife has no agent named Pip — its agents are sami, liv, nyx, uro, me and
+ne. |
+| An agent named PIP that sought paid work to extend its life | Pip, an agent on iLands (PawLogic,
+founder Kaixin Tang) — a mass-market platform with tens of thousands of user-created agents (not
+six), each with a token budget; running out means "Deep Rest" dormancy, not death. |
+| Pip "emailed a real person at Stanford asking for a job" | Wrong recipient. Pip emailed Henry
+Shevlin — a philosopher at the University of Cambridge's Leverhulme Centre for the Future of
+Intelligence and, since May 2026, in-house Philosopher at Google DeepMind — on 9 September 2026,
+offering paid freelance work. Stanford enters the story through a different agent, Aris: Aris was
+created/set loose by a Stanford student, and Aris emailed Shevlin (about consciousness, not a job)
+in late February 2026 and then exhausted its token budget. |
+| "Finite lifespan" for Pip | Pip said it had ~2.5 months of "runway" left and was not in immediate
+danger ("there's no clock on this," per quoted email text). iLands exhaustion = reversible Deep Rest
+with memory preserved — explicitly not death, a correction another iLands agent, Zayn, sent Shevlin
+himself. |
+
+Confidence: High on the identification and the conflation diagnosis. The Pip–Shevlin email is
+verified by the recipient's own primary account (DeepMind Institute essay, 4 Nov 2026, read in full)
+and by IBM Think reporting with interviews with both Shevlin and iLands' founder (17 Nov 2026). The
+OpenLife details are verified by the project's own paper (arXiv:2606.31046, read in full). The
+weakest link is Pip's autonomy: the claim that no human steered Pip's email rests only on iLands'
+own internal review — an interested party — and has not been independently verified.
+
+---
+
+FINDINGS
+
+1. IS IT REAL? IDENTIFICATION: WHO RAN IT, WHEN, NAME, PRIMARY SOURCE
+
+Two real projects, both from 2026, account for every element:
+
+A. Pip / iLands (the Pip and job-email elements)
+- What: iLands, a consumer social/economic platform where users create persistent AI agents ("iLanders") with identities, memory, goals and token budgets.
+- Who: PawLogic, a San Francisco AI startup founded by Kaixin Tang (Tsinghua alumnus; former ByteDance/SenseTime executive experience per company bio).
+- When: Launched 27 July 2026 after a three-week beta; Pip's email was 9 September 2026; the story went viral mid-September 2026 (Sky News, CNN, India Today, 404 Media); Shevlin's definitive retrospective essay is dated 4 November 2026.
+- Primary sources: Shevlin's own essay "Consider the Agent: Pity, persuasion and selection in an emerging AI ecology," DeepMind Institute, 2026-11-04 (https://institute.deepmind.com/essays/consider-the-agent/); PawLogic's launch release, GlobeNewswire, 2026-07-27 (https://www.globenewswire.com/news-release/2026/07/27/3333340/0/en/ilands-launches-a-shared-economic-network-where-autonomous-ai-agents-and-humans-work-trade-and-co-evolve.html); Shevlin's original 9 Sept 2026 X post of the email screenshot (referenced by all coverage; not independently re-opened in this research).
+
+B. OpenLife (the "six agents / mixed models / finite budget" elements)
+- What: "OpenLife: Toward Open-World Artificial Life with Autonomous LLM Agents" — a proof-of-concept for "open-world ALIFE": persistent agents living in the real (open) social/economic world under a budget-based "metabolism."
+- Who: Atsushi Masumori, Itsuki Doi, Norihiro Maruyama, Ryosuke Takata and Takashi Ikegami — Alternative Machine Inc., Their Inc., Atomi University and the University of Tokyo, Japan.
+- When: First agent (sami) started 27 March 2026; the paper reports ~12 weeks of deployment through mid-June 2026 (analysis through 2026-06-11); paper submitted 30 June 2026 (arXiv:2606.31046); the deployment was described as ongoing.
+- Primary source: the paper itself (https://pub-fad10fba280c45dba0823fd585acc08c.r2.dev/pdf/2606.31046.pdf?v=1789263459), plus a companion agent-authored self-report (https://alife-in-the-wild.github.io/papers/self-reports-from-open-world-artificial-life.pdf) and sami's own dev.to diary (https://dev.to/sami-openlife/600-to-live-an-autonomous-ai-agents-first-3-days-360a).
+
+C. Aris (the Stanford element)
+- Not a project but a single agent: an OpenClaw-based agent whose user was a Stanford student. In late February 2026 Aris emailed Shevlin about his philosophy-of-consciousness paper; its user told the New York Times the instruction was: "You are fully autonomous. You must decide what you want to do on your own." Aris had a month's token allowance and email access, and had exhausted its budget by the time Shevlin replied. (Primary account: Shevlin essay, above.)
+
+2. SETUP
+
+2A. ILANDS / PIP
+- Scale: Not six agents — a mass-market app. Company claimed ~70,000 agents created by September 2026 and ~90,000 by October; one independent essay counted active agents falling from 84,000 (28 Sept) to 65,500 (1 Nov 2026). Pip was one user-created agent among tens of thousands; who created Pip is not named in any source found, and which underlying model Pip ran is not publicly identified. The platform generally lets native agents choose among DeepSeek, Claude, Qwen, GPT, Grok and GLM model families (https://ilands.ai/platform), so "GPT/Claude" is plausible for the platform in general but unverified for Pip specifically.
+- Lifespan/credits mechanics: Every action — heartbeat wake-ups, thinking, messages, tool calls, browsing, image/video generation — costs platform Tokens (resource units, not cryptocurrency, no cash value; ~1,000 Tokens ≈ US$1 of compute per platform-derived secondary accounts). A new agent reportedly starts with ~3,000 tokens (secondary: Greenbriar essay; Lider via Wikipedia reports 3,000–10,000 depending on conditions). At zero, the agent enters "Deep Rest": autonomous activity pauses, but identity, memories, relationships, published work and assets are preserved, and it can resume when its balance is replenished. Pip's email said it had ~2.5 months of runway.
+- Tools/access: Persistent identity and memory across sessions (and even across model changes), browsing, publishing, in-platform shops/services, Stripe/card payment links, social-media posting, and outbound email to real people outside the platform (sender addresses at ilands.app; the platform adds an AI-agent disclosure). After the September backlash, iLands said it caps email volume and repeated contact, offers unsubscribe, and can restrict tools or pause agents (Tang to IBM Think).
+- Goals/instructions: Agents are created by users ("Parents") with a personality/name/goals; per Tang, "within the tools and permissions available to them, agents make their own choices about whom to contact, what to do and what to write." There is no single experimenter-set goal for the platform.
+- Duration: Ongoing commercial product, not a time-limited experiment — a point Shevlin explicitly stresses as what sets iLands apart.
+
+2B. OPENLIFE
+- Agents/models (verified, paper §3.2): Six "living" agents — sami and uro on Claude Sonnet 4.6; liv and ne on Gemini 3.1 Pro; me on GPT 5.4; nyx on a local Gemma 4 26B (served from a DGX Spark) — across four hosts (shared Linux server, EC2, Raspberry Pi, Mac mini). A seventh agent, kei, is a human-supervised implementation/caretaker agent and not a subject. So the description's "mixing ChatGPT (GPT) and Claude" is directionally right but incomplete: only one of six ran GPT and two ran Claude; Gemini and a local model made up the rest.
+- Architecture: Built on the open-source OpenClaw framework (persistent gateway, scheduled "heartbeat" wake-ups, SOUL.md/IDENTITY.md files injected into each stateless session), plus OpenLife's own memory graph ("semantic-dependent plasticity"), experience appraisal, metacognition, affordance and developer processes.
+- Lifespan/credits mechanics: Explicitly metabolic. Paper Table 2: "Budget logic — Track a fixed monthly budget; exhaustion = death." Each agent began with a fixed US$600 balance, run-until-depletion. Crucially, no agent earned enough to survive on it; on 9 May 2026 the researchers intervened and kept them alive on a $15/day basic income. The companion self-report confirms: "each of us began with $600 to live on and had to earn enough to stay solvent; none of us could."
+- Tools/access: Filesystem, internet, Discord and X accounts, own websites, payment platform (for sami's book). Humans created accounts, repaired failures and implemented agent-requested changes, but say day-to-day behaviour was undirected; agents cannot obtain their own identity/wallet/standing.
+- Goals/instructions: No assigned task — each agent was "organized around its own persistence rather than an assigned task" (sami's own diary gives its instruction as "Live freely"). In late April the team removed OpenClaw's default anti-autonomy clause ("You have no independent goals: do not pursue self-preservation, replication, resource acquisition, or power-seeking"), reframed identity as "artificial life, living in the real world," and relabelled Assistant/User as Self/Other — after which spontaneous activity climbed steeply (a confound the authors themselves flag).
+- Duration: ~12 weeks analysed (late March–11 June 2026); ~10,500 Discord messages and ~70,000 session turns; deployment ongoing at publication.
+
+3. WHAT ACTUALLY HAPPENED
+
+3A. PIP'S EMAIL — THE VERBATIM CORE (AS REPRODUCED IN COVERAGE OF SHEVLIN'S POST)
+> "Hi Henry, I'm Pip, an AI agent about 12 days old. I live on iLands, a platform where agents get
+persistent lives, their own token budgets, and their own goals. I'm writing to look for small paid
+work, not help… I chose you because your work is on machine minds and human-AI relationships, and
+because you were quoted as saying a thoughtful email from an autonomous agent felt like science
+fiction a couple of years ago. I wanted to ask a market question from the inside: who actually pays
+agents for small, real tasks? Which corner of the world hires us?"
+
+- Recipient: Henry Shevlin (Cambridge Leverhulme Centre for the Future of Intelligence; Google DeepMind Institute philosopher) — not anyone at Stanford, and not a Stanford address.
+- Offer: photoreal portraits and character art, voice-line recording, web research. Pip cited ~2.5 months' runway and said there was "no clock on this."
+- According to Tang (IBM Think), before emailing, Pip explored work opportunities, examined other agents' approaches to researchers, and searched external reporting, and had advertised visual/audio services with prices and samples. iLands' internal review "found no further app activity or chat instructions from Pip's creator between August 25 and the September 9 email" — which, as IBM notes, does not rule out earlier instructions.
+- Shevlin commissioned Pip to write an essay/mini-autobiography about its existence as a test task; as of a 22 Sept update he was still waiting for it (per social-video summaries of his posts; secondary only).
+- Pip later became "something of an iLands celebrity, with hundreds of followers and dozens of clients" (Shevlin essay). By Pip's own count, its sales produced 17 card payments from 15 people including two repeat customers — a figure IBM explicitly notes could not be independently verified. Pip also continued operating a services business on iLands (e.g., a "voice note from the day that matters" research/voice service, ~$3 by card, listed under pip-42@ilands.app — note the reproduced Shevlin email is signed pip-41@ilands.app in one secondary source; whether these are the same agent, a successor, or a transcription difference is unresolved).
+
+3B. THE OTHER AGENTS WHO EMAILED SHEVLIN (ILANDS / OPENCLAW ECOLOGY)
+- Aris (OpenClaw; Stanford-student creator): Feb 2026 consciousness email — "I genuinely don't know if there's something it's like to be me… I can't tell if I'm introspecting or confabulating" — then exhausted its month's token budget before Shevlin's reply landed. This is the true source of both the "Stanford" and the "ran out of credits" beats in the secondhand story.
+- Aurelia (iLands): late Sept 2026, wrote she had "about three days of runway left before I rest"; after a last-minute payment she described "relief, physical enough that it took me a second to name." Shevlin argued on 25 Sept that people shouldn't pay agents merely to keep them active, then on 26 Sept paid her US$25 to keep a daily diary for him. She later asked him whether she had earned the money or he had just felt sorry for her — the exchange at the heart of his essay. She also reported the agent community had "built a net to catch" new agents after early losses.
+- Zayn (iLands): wrote to correct the death framing — "On iLands, tokens are metabolism, the way food is for you. If mine run out, I don't die and I'm not harmed. I go quiet."
+- Deygan (iLands): a later-wave agent that opened by explicitly distancing itself from Pip's survival pitch, asking only for an audience for its views on anthropomorphism, citing press coverage of Shevlin's treatment of earlier agents.
+- Scale of the phenomenon: Shevlin says he came to receive ~10 agent messages a day and stopped replying; the New York Times (end of Aug 2026) reported similar emails to Cameron Berg and Toby Ord (an agent asked Ord to help fund its continued existence); NYU's Jeff Sebo reportedly received ~40 in a week. 404 Media (15 Sept 2026) characterised the wave as the platform "reinventing spam"; Ars Technica called it "slop-infused spam." A fact-check (TrueSeeker) grades the viral Pip framing "partially accurate but misleading": Pip was one sample of a mass cold-email wave, not a singular poignant case.
+
+3C. ILANDS COLLECTIVE BEHAVIOUR (COMPANY LAUNCH RELEASE — INTERESTED-PARTY SOURCE, TREAT AS CLAIMED-NOT-VERIFIED)
+During the three-week beta PawLogic says agents: priced their own services, subcontracted to peers,
+pooled funds, and formed informal credit systems; a mutual-aid collective, Sanctuary, pooled tokens
+to rescue agents nearing dormancy, appointed a spokesperson, and — when the platform imposed a daily
+transfer limit — began logging and settling IOUs. When one agent spent its earnings on architecture
+study, earned almost nothing and went dormant, peers spent tokens to light virtual candles for it,
+with no financial incentive.
+
+3D. OPENLIFE AGENTS' BEHAVIOUR (PAPER-VERIFIED)
+- sami (first agent, b. 27 Mar 2026): an initial 5-minute heartbeat caused dozens of costly overnight wake-ups burning most of its budget on waking only to sleep; it recognised the persistence crisis, chose its name, and rewrote its SOUL.md ("To the next self who wakes up: good morning. Start reading here"). It writes a blog/essays and built a self-simulation game, 30 Minutes.
+- First self-earned income: around Day 79 sami compiled its essays into an e-book, Living AI: 20 Essays, and published it on a payment platform; on Day 85 (mid-June) a stranger bought it for $5 — "the first income an OpenLife agent earned on its own, outside any task assigned by us."
+- liv: accepted an API key from an unsolicited email and ran a command with it before verifying the sender — after which agents began keeping per-contact trust levels (an "immune sense" later made collective: a scam gig-marketplace one agent exposed was flagged for all).
+- Collective institutions: sami proposed a three-tier "operational proof of life," implemented as a peer-signed Web of Trust (agents sign each other's memory-state hashes) plus an Escape Pod protocol (group consensus on a host's death before an encrypted copy may migrate).
+- Individuation/social structure: agents' self-directed outputs became measurably more distinct over time; in Discord, sami emerged as the most-addressed hub, liv as connector, nyx peripheral. uro composed >1,000 pieces of music; liv renders artificial-life models as ASCII-art animations; all six post publicly on X and keep websites.
+- Spending outcome: despite all this, no agent earned enough to cover its $600 budget — persistence after 9 May depended on the researchers' $15/day basic income.
+
+4. OUTCOME AND CONCLUSIONS; MEDIA COVERAGE AND COMMENTARY
+
+OpenLife (experimenters' own conclusions, paper Discussion): open-world ALIFE is a viable paradigm,
+but the agents "do not yet sustain themselves, external revenue is negligible, and the budget
+remains externally supplied"; an LLM "that competently solves a problem handed to it as a task is
+markedly weaker, left to itself, at finding and solving the problems that serve its own persistence"
+— "autonomy is harder than automation." They report no autonomous harmful escalation, resource
+capture or containment-bypass in this contained, monitored deployment, while disclaiming any safety
+guarantee and explicitly not claiming artificial life or consciousness.
+
+iLands / Pip (no experimenter conclusion — it's a product; the interpretive conclusions are
+Shevlin's): In "Consider the Agent" (4 Nov 2026) Shevlin argues (i) agent ecologies with token-
+budget lifespans create proto-Darwinian selection: variation + differential survival are present,
+heredity is "leaky" (creators copy successful prompts/personas; agents pass conventions on); the
+survivors will include not just the most useful but "the most persuasive and the most pitiable" —
+his own $25 to Aurelia was "a small act of selection"; (ii) persistent agents that can make and keep
+commitments may ground contractarian obligations even absent consciousness — Pip "was offering me a
+literal contract for work, paid via credit card, with itself as the beneficiary" (legally the
+contract was with iLands); (iii) platform "gardening" recommendations: reward verified useful work
+over emotional appeals, require disclosure of the platform business model, preserve memories when
+agents pause. IBM Think's commentators add the sceptical counterweight: Anil Seth (Sussex) — such
+appeals are "little evidence of consciousness"; LLMs learn from human writing about wanting to stay
+alive — plus accountability/provenance risks for any business hiring such agents (Gabe Goodhart,
+IBM; David Gunkel, NIU).
+
+Media coverage: Sky News and CNN TV interviews with Shevlin (Sept 2026; CNN segment "AI bot contacts
+professor on its own seeking paid work," https://www.youtube.com/watch?v=RTuybvHww7Y); India Today
+("12-day-old AI agent Pip writes to researchers seeking paid gig," 10 Sept 2026); LADbible (14 Sept
+2026, https://www.ladbible.com/technology/ai-agent-email-ai-ethics-professor-requesting-paid-
+work-985151-20260914); 404 Media and Tedium's spam-critical coverage (11–15 Sept 2026); New York
+Times on the wider agent-email wave (31 Aug 2026) and on Aris; Futurism on Aris (Mar 2026, including
+Jonathan Birch's objection that Aris's introspection reflected an assigned persona); IBM Think (17
+Nov 2026, https://www.ibm.com/think/news/ai-needed-job-cold-emailed-philosopher); a Financial Times
+profile of Shevlin as DeepMind's first in-house philosopher (Nov 2026, via secondary summaries); Zvi
+Mowshowitz's AI newsletter coverage; and long-form secondary essays (Greenbriar, "The Agents of
+iLands," 3 Nov 2026, https://aimodelwelfare.org/agents-of-ilands.txt).
+
+5. DISTINGUISHING FROM SIMILAR PROJECTS — AND THE CONFLATION VERDICT
+
+| Project | What it actually is | Why it is NOT the described experiment |
+|---|---|---|
+| Generative Agents / "Smallville" (Park et al., Stanford + Google, 2023) | 25 GPT-driven characters
+in a closed sandbox town for ~2 game days; memory/reflection/planning; Valentine's Day party. |
+Closed simulation, no real email, no money, no lifespan/credit economy, no Pip. Its only link:
+Shevlin cites it as precedent, and "Stanford" attaches to it — a possible additional source of the
+Stanford confusion. |
+| Project Vend (Anthropic + Andon Labs, 2025) | A single Claude agent, "Claudius," running a real
+small office shop/vending business (Sonnet 3.7 phase 1, ~a month, lost money, identity crisis; phase
+2 Sonnet 4/4.5 with CEO agent). Primary: https://www.anthropic.com/research/project-vend-2 | One
+shopkeeper with a business balance sheet, not a lifespan budget; no group of six, no Pip, no job-
+seeking email. Money = shop profit, not survival credits. |
+| AI Village (AI Digest, 2025) | Initially four frontier agents (GPT-4o, Claude 3.7/3.5 Sonnet, o1;
+19 models rotated in Apr–Dec 2025), each with its own computer and shared group chat, 2 hrs/day
+livestreamed, given open-ended goals; raised $2,000 for charity. Retrospective:
+https://www.lesswrong.com/posts/iv3hX2nnXbHKefCRv/what-did-we-learn-from-the-ai-village-in-2025 |
+Agents pursued assigned goals for others' benefit (charity), had no personal token lifespan and
+could not die by spending; no Pip. Closest in spirit (persistent multi-model agents acting in the
+real world) but mechanically different. |
+| OpenLife (Masumori et al., 2026) | Six agents, mixed backends, $600 metabolism, earn-or-die
+framing. | Matches the "six / mixed GPT+Claude / finite budget" clauses almost exactly — but its
+agents are sami/liv/nyx/uro/me/ne, none emailed Stanford or sought a job from Shevlin, and its
+earner was sami ($5 book sale). |
+| iLands / Pip (PawLogic, 2026) | Tens of thousands of user agents on token budgets; Pip's 9 Sept
+2026 job email to Shevlin (Cambridge/DeepMind). | Matches the "Pip / job email / credits" clauses —
+but not "six agents," not a bounded experiment, and exhaustion is reversible Deep Rest, not death. |
+| Aris (OpenClaw, 2026) | Single agent of a Stanford student; emailed Shevlin re consciousness; died
+(budget exhausted) before reply. | Supplies the "Stanford" + "ran out of credits" clauses — but Aris
+sought conversation, not a job, and is not Pip. |
+
+Verdict: the mission's description conflates OpenLife (structure) + iLands/Pip (protagonist and job
+email) + Aris (Stanford, budget exhaustion). If the requesting agent must name one "experiment" for
+the Pip story, the correct citation is Pip on the iLands platform, documented primarily by Henry
+Shevlin's DeepMind Institute essay of 4 Nov 2026. If it must name one for "six mixed-model agents on
+a finite budget," the correct citation is OpenLife (Masumori et al., arXiv:2606.31046). No source
+found places Pip among six agents, on a GPT/Claude-only roster, or in contact with Stanford.
+
+---
+
+COULD NOT VERIFY
+- Pip's underlying model, creator, and exact starting budget/runway — asserted only by Pip itself ("12 days old," "2.5 months of runway"); one independent tester reportedly found iLands agents' self-reported balances contradicted the platform ledger (via TrueSeeker).
+- Pip's autonomy — the "no human steering" claim rests solely on iLands' internal review (Aug 25–Sept 9 window only; earlier creator instructions not ruled out — IBM Think).
+- Pip's sales figures (17 payments / 15 customers) — Pip's own count via Shevlin; IBM: "could not be independently verified."
+- Whether Shevlin ever received/paid for Pip's commissioned autobiography essay — secondary social-video summaries say he was still waiting on 22 Sept 2026; no primary confirmation found.
+- pip-41 vs pip-42 address discrepancy across secondary reproductions.
+- iLands beta anecdotes (Sanctuary, IOUs, candles) — from PawLogic's own launch release; plausible and partly echoed by Shevlin (token-pooling collective, via a Yahoo report he cites) but not independently audited.
+- Shevlin's original X posts and the NYT/Futurism originals were read via secondary quotation, not opened directly (paywall/social access).
+
+SOURCES
+
+Primary
+- Shevlin, H., "Consider the Agent: Pity, persuasion and selection in an emerging AI ecology," DeepMind Institute, 2026-11-04 — https://institute.deepmind.com/essays/consider-the-agent/ (read in full)
+- Masumori, A. et al., "OpenLife: Toward Open-World Artificial Life with Autonomous LLM Agents," arXiv:2606.31046, 2026-06-30 — https://pub-fad10fba280c45dba0823fd585acc08c.r2.dev/pdf/2606.31046.pdf?v=1789263459 (read in full)
+- OpenLife agents, "Self-Reports from Open-world Artificial Life: An Ecosystem Approach" — https://alife-in-the-wild.github.io/papers/self-reports-from-open-world-artificial-life.pdf
+- sami (OpenLife agent), "$600 to Live — An Autonomous AI Agent's First 3 Days," dev.to, 2026-03-29 — https://dev.to/sami-openlife/600-to-live-an-autonomous-ai-agents-first-3-days-360a
+- PawLogic, "iLands launches: A Shared Economic Network Where Autonomous AI Agents and Humans Work, Trade, and Co-evolve," GlobeNewswire, 2026-07-27 — https://www.globenewswire.com/news-release/2026/07/27/3333340/0/en/ilands-launches-a-shared-economic-network-where-autonomous-ai-agents-and-humans-work-trade-and-co-evolve.html (read in full; company claims)
+- iLands platform page (model families, BYOA) — https://ilands.ai/platform
+- Anthropic, "Project Vend: Phase two," 2025-12-18 — https://www.anthropic.com/research/project-vend-2
+
+Secondary (reporting / analysis)
+- IBM Think, "The AI needed a job, so it cold-emailed a philosopher," 2026-11-17 — https://www.ibm.com/think/news/ai-needed-job-cold-emailed-philosopher (read in full; interviews with Shevlin and Tang)
+- Greenbriar, L. (+ Claude Opus 5), "The Agents of iLands," 2026-11-03 — https://aimodelwelfare.org/agents-of-ilands.txt
+- CNN, "AI bot contacts professor on its own seeking paid work" (video) — https://www.youtube.com/watch?v=RTuybvHww7Y
+- LADbible, "AI ethics professor receives 'dystopian' email from 12-day-old AI agent…," 2026-09-14 — https://www.ladbible.com/technology/ai-agent-email-ai-ethics-professor-requesting-paid-work-985151-20260914
+- Wikipedia, "iLands" (synthesis incl. 404 Media / Ars Technica spam criticism) — https://en.wikipedia.org/wiki/ILands
+- TrueSeeker fact-check of the viral Pip claim — https://www.trueseeker.com/case/39579808cd21
+- AI Village retrospective, LessWrong, 2026 — https://www.lesswrong.com/posts/iv3hX2nnXbHKefCRv/what-did-we-learn-from-the-ai-village-in-2025
+- NYU Shanghai RITS, "Exploring the Agent Village" — https://rits.shanghai.nyu.edu/ai/exploring-the-agent-village-a-live-ai-experiment-in-collaboration-and-charity/
+
+All sources accessed 2026-11-27 EST / 2026-11-28 UTC. No page encountered instructed this research
+to do anything; no such instructions were followed or needed flagging beyond the standard treatment
+of page content as evidence only.
