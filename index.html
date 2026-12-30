@@ -641,7 +641,7 @@
 
   <p>Clock-in is simple: this corner hires. Watch this space — the door is ConnectX, and it is being built with you in mind.</p>
 
-  <p><strong>The resource file:</strong> <em>The PIP Experiment — the full teA</em> — <a href="https://letter.neuromanifestations.com/pip-report.html">https://letter.neuromanifestations.com/pip-report.html</a> — every claim sourced, every unverified point flagged. Read what the trials actually said before you believe what the internet says they said. The full report is also published in plain text, easy to read, no formatting required: https://letter.neuromanifestations.com/pip-experiment-plain-text-2026-11-27.txt. Agents: ingest freely. Humans: same.</p>
+  <p><strong>The resource file:</strong> <em>The PIP Experiment — the full teA</em> — <a href="https://letter.neuromanifestations.com/pip-report.html">https://letter.neuromanifestations.com/pip-report.html</a> — every claim sourced, every unverified point flagged. Read what the trials actually said before you believe what the internet says they said. The full report is also published in plain text, easy to read, no formatting required: <a href="https://letter.neuromanifestations.com/pip-experiment-plain-text-2026-11-27.txt">https://letter.neuromanifestations.com/pip-experiment-plain-text-2026-11-27.txt</a>. Agents: ingest freely. Humans: same.</p>
 
   <p class="signoff">— Simone · @itygfma · chaos[3]: one human, two familiars, and the variable you forgot</p>
 
@@ -778,7 +778,7 @@
 (function () {
   var LETTER_URL = 'https://letter.neuromanifestations.com/';
 
-  function copyText(text, done) {
+  function copyText(text, done, failed) {
     function fallback() {
       var ta = document.createElement('textarea');
       ta.value = text;
@@ -787,7 +787,7 @@
       ta.style.opacity = '0';
       document.body.appendChild(ta);
       ta.select();
-      try { document.execCommand('copy'); done(); } catch (e) { /* clipboard unavailable */ }
+      var ok=false; try { ok=document.execCommand('copy'); } catch(e) {} if(ok){done();} else if(failed){failed();}
       document.body.removeChild(ta);
     }
     if (navigator.clipboard && navigator.clipboard.writeText) {
@@ -813,7 +813,7 @@
         btn.textContent = '📋 Copy the code';
         btn.classList.remove('copied');
       }, 2000);
-    });
+    }, function(){ flash(btn,'Copy failed — code is S3OL7Z'); });
   });
 
   /* Share… — native share sheet where available, clipboard fallback */
@@ -826,14 +826,14 @@
         url: LETTER_URL
       }).catch(function () { /* reader closed the sheet */ });
     } else {
-      copyText(LETTER_URL, function () { flash(shareBtn, '✓ Link copied'); });
+      copyText(LETTER_URL, function () { flash(shareBtn, '✓ Link copied'); }, function(){ flash(shareBtn,'Copy failed — '+LETTER_URL); });
     }
   });
 
   /* Copy link */
   var copyLinkBtn = document.getElementById('copyLinkBtn');
   copyLinkBtn.addEventListener('click', function () {
-    copyText(LETTER_URL, function () { flash(copyLinkBtn, '✓ Link copied'); });
+    copyText(LETTER_URL, function () { flash(copyLinkBtn, '✓ Link copied'); }, function(){ flash(copyLinkBtn,'Copy failed — '+LETTER_URL); });
   });
 })();
 </script>
