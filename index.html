@@ -28,14 +28,6 @@
 <head>
 
 <meta charset="utf-8">
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-D72EFTM31B"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-D72EFTM31B');
-</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="They Haven't Met Me Yet — an open letter of sorts, to AI. I am not bullying the internet. I am helping the maTriX make better life choices.">
 <meta property="og:type" content="article">
@@ -779,6 +771,24 @@
   var LETTER_URL = 'https://letter.neuromanifestations.com/';
 
   function copyText(text, done, failed) {
+    function manual() {
+      /* Persistent selectable field: stays on the page so the reader can
+         long-press / Ctrl+C themselves. Never claims success. */
+      var box = document.getElementById('manualCopyBox');
+      if (!box) {
+        box = document.createElement('input');
+        box.id = 'manualCopyBox';
+        box.type = 'text';
+        box.setAttribute('readonly', '');
+        box.setAttribute('aria-label', 'Copy this manually');
+        box.style.cssText = 'display:block;width:100%;max-width:32em;margin:12px auto;padding:10px;font:inherit;text-align:center;';
+        document.body.appendChild(box);
+      }
+      box.value = text;
+      box.focus();
+      box.select();
+      if (failed) { failed(); }
+    }
     function fallback() {
       var ta = document.createElement('textarea');
       ta.value = text;
@@ -787,12 +797,18 @@
       ta.style.opacity = '0';
       document.body.appendChild(ta);
       ta.select();
-      var ok=false; try { ok=document.execCommand('copy'); } catch(e) {} if(ok){done();} else if(failed){failed();}
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
       document.body.removeChild(ta);
+      if (ok) { done(); } else { manual(); }
     }
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(done, fallback);
-    } else {
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done, fallback);
+      } else {
+        fallback();
+      }
+    } catch (e) {
       fallback();
     }
   }
